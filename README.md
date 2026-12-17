@@ -70,3 +70,15 @@ python3 racepwn.py --url https://target.com/api/withdraw \
 ## Author
 
 [zwanski](https://zwanski.bio) — Zwanski Tech / Tinosoft Informatique
+
+## Responsible use and test safety
+
+Use racepwn only against systems you own or are explicitly authorized to assess. Prefer a local test application with a deliberately vulnerable, resettable endpoint. Do not test payment, account, inventory, coupon, or other state-changing production workflows without written authorization and an agreed test plan. Keep concurrency and request volume within the approved limits.
+
+A response outlier is a candidate signal, not proof of a race condition. Confirm results with repeatable tests, server-side evidence, and a control run. Timing varies with network, TLS, server scheduling, and HTTP/2 implementation; the tool cannot guarantee packet timing or a vulnerability verdict.
+
+## Project discovery
+
+**Suggested GitHub topics:** http2, race-conditions, concurrency-testing, application-security, security-research, python
+
+For bug reports and feature requests, open a GitHub issue with a minimal reproduction and sanitized evidence. Contributions should include tests or a clear validation procedure. Please read the license before reusing or redistributing this project.
